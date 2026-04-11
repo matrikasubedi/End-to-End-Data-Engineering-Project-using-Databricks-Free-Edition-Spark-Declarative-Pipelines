@@ -4,7 +4,7 @@ from pyspark.sql.functions import md5, concat_ws, sha2
 
 # Configuration
 SOURCE_PATH = "s3://goodcabs/data-store/city"
-
+# Here we are declearing materalized view
 @dp.materialized_view(
     name="transportation.bronze.city",
     comment="City Raw Data Processing",
